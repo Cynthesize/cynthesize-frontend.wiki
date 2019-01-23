@@ -1,0 +1,1 @@
+Cynthesize is planning to participate in Google Summer of Code 2019
