@@ -3,3 +3,6 @@
 - Programs
 	- [Google Summer of Code 2019](https://github.com/Cynthesize/frontend/wiki/Google-Summer-of-Code-2019)
 - [Hasura's GraphQL Engine](https://github.com/Cynthesize/frontend/wiki/Hasura's-GraphQL-Engine)
+	- [Fragments](https://github.com/Cynthesize/frontend/wiki/Fragments)
+	- [Queries](https://github.com/Cynthesize/frontend/wiki/Queries)
+	- [Mutation](https://github.com/Cynthesize/frontend/wiki/Mutation)
