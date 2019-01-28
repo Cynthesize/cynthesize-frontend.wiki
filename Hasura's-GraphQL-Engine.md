@@ -12,5 +12,5 @@ Writing Queries, mutations and subscriptions are pretty easy and can be done qui
 
 The detailed explaination of writing methods are given below:
 - [Queries](https://github.com/Cynthesize/frontend/wiki/Queries)
-- [Mutation](https://github.com/Cynthesize/frontend/wiki/Mutations)
+- [Mutation](https://github.com/Cynthesize/frontend/wiki/Mutation)
 - [Fragments](https://github.com/Cynthesize/frontend/wiki/Fragments)
