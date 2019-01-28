@@ -11,6 +11,6 @@ It comes with a UI that lets you create and view tables on your database and mak
 Writing Queries, mutations and subscriptions are pretty easy and can be done quite easily. The concept behind writing these methods is that, these methods are used to communicate with your backend database. These are similar to writing SQL queries, like `SELECT * FROM Table_name` on the backend to communicate with the backend. Here, the backend layer is completly removed and the database is exposed to these endpoint. So we write the queries in the frontend by specifying the type of queries/mutations, the variables related to them and what column values we want in return.
 
 The detailed explaination of writing methods are given below:
-- [Queries]()
-- [Mutation]()
-- [Subscriptions]()
+- [Queries](https://github.com/Cynthesize/frontend/wiki/Queries)
+- [Mutation](https://github.com/Cynthesize/frontend/wiki/Mutations)
+- [Fragments](https://github.com/Cynthesize/frontend/wiki/Fragments)
