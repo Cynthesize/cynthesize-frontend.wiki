@@ -33,6 +33,15 @@ A. Writing a good project proposal, engaging with the community, helping other s
 
 A. All the projects at Cynthesize are important to us and should suffice with minimal experience to get started. Other than these, we're open to new outlook on the project and the features you want to add.
 
+## Selection Criteria
+
+In order to select students for GSoC, we will mainly be looking at three things:
+
+- The quality of the submitted proposal
+- The quality of the applicant's previously-submitted PRs (in order to assess their ability to code, debug, break down complex tasks, etc.). Note that quantity isn't a prerequisite in itself, though contributors who've submitted multiple PRs are likely to have had more opportunities to demonstrate the abilities needed to succeed in GSoC.
+- Our prior experience working with the student (e.g. do they keep commitments, communicate well, demonstrate independence/initiative/responsiveness, help others, etc.)
+
+
 ## GSoC Proposal Template
 
 We've put together a [GSoC Proposal Template](https://github.com/Cynthesize/frontend/wiki/GSoC-Proposal-Template) and would love if you take a look at it. This is a template we propose but following the exact pattern is not required. We just want to make sure that whatever you know about the project should appear in the proposal so that we could provide a fair judging
