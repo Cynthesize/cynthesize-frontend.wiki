@@ -46,7 +46,7 @@ In order to select students for GSoC, we will mainly be looking at three things:
 
 We've put together a [GSoC Proposal Template](https://github.com/Cynthesize/frontend/wiki/GSoC-Proposal-Template) and would love if you take a look at it. This is a template we propose but following the exact pattern is not required. We just want to make sure that whatever you know about the project should appear in the proposal so that we could provide a fair judging
 
-## Project
+## Ideas for Google Summer of Code 2019 Projects
 
 ### Improvements in codebase and developer experience 
 
