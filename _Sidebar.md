@@ -2,6 +2,7 @@
 - [The Codebase](https://github.com/Cynthesize/frontend/wiki/Cynthesize-Codebase)
 - Programs
 	- [Google Summer of Code 2019](https://github.com/Cynthesize/frontend/wiki/Google-Summer-of-Code-2019)
+	- [GSoC Proposal template](https://github.com/Cynthesize/frontend/wiki/GSoC-Proposal-Template)
 - [Hasura's GraphQL Engine](https://github.com/Cynthesize/frontend/wiki/Hasura's-GraphQL-Engine)
 	- [Fragments](https://github.com/Cynthesize/frontend/wiki/Fragments)
 	- [Queries](https://github.com/Cynthesize/frontend/wiki/Queries)
