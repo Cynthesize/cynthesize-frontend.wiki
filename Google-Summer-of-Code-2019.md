@@ -49,15 +49,24 @@ We've put together a [GSoC Proposal Template](https://github.com/Cynthesize/fron
 ## Ideas for Google Summer of Code 2019 Projects
 
 ### Improvements in codebase and developer experience 
+**Mentors:** @adeora7
+**Difficulty:** Medium
+**Prerequisites:** Angular, Writing tests, Python
 
 This project is geared towards adding a number of features to the code itself making it easier for developers to contribute, and improve the quality of the code being pushed as well. These features include: 
-Wrapping the entire codebase in tests, end-to-end testing. 
 
+- Wrapping the entire codebase in unit tests and E2E tests. 
+- Authenticated queries with secure endpoint calls to GraphQL engine.
+- Write scripts for linting, automating migrations, automation developer workflow.
 - Adding analytics to the entire website flow, from registration to every project that uses our platform and the entire idea feed.
-- Adding a Continuous Integration/Continuous Development pipeline to the codebase
-- More suggestions regarding improvements in the codebase are definitely appreciated above and beyond the points suggested above.    
+- Writing scripts for production build.
+- Adding a Continuous Integration pipeline to the codebase
+- More suggestions regarding improvements in the codebase and development process are definitely appreciated above and beyond the points suggested above.
 
 ### Gamification of the project development platform 
+**Mentors:** @agbilotia1998
+**Difficulty:** Medium
+**Prerequisites:** Angular, GraphQL, JavaScript, HTML, CSS.
    	
 This project is comprehensive in nature, meaning all parts of the codebase that are present will be affected in some form or the other by this. Cynthesize plans to add gamification features to the project development platform. This platform will divide each project into a number of stages (pre-decided or done by an expert), along with a number of checkpoints. 
 
@@ -66,16 +75,28 @@ These checkpoints will then be regularly monitored by mentors, who will be givin
 The main focus of the project is to add both the user-end functionalities in Angular as well as using Hasura and GraphQL in order to implement at least a functioning beta of the entire system. 
 
 ### Feature improvements to the Cynthesize platform 
+**Mentors:** @scoppiare99
+**Difficulty:** Easy
+**Prerequisites:** Angular, APIs, 
             
 There are a number of features which would improve the workflow of those building their projects with the help of Cynthesize. These features include: 
+- Making use of latest style guide.
+- Fixing bugs throughout the platform.
 - Adding GitHub API to monitor project status via the Cynthesize platform 
 - Integrating Trello and Slack into the Cythesize project workflow 
 - Enable semantic tagging of the projects based on their codebase and their descriptions
  
 
 ### Experimental features 
+**Mentors:** @WickedBrat
+**Difficulty:**: Hard
+**Prerequisites:** GraphQL, Angular, HTML, CSS
  
-Since Cynthesize is very young, we’re open to expanding our platform to other verticals besides developer projects, most importantly for researchers. Researchers still do not have a well-defined task management infrastructure, and hence, we would like to build upon the current codebase and create a new category of research-based projects different from usual developer projects. This creates further needs for the project addition mechanism to be generalised across various categories of projects.
+Since Cynthesize is very young, we’re open to expanding our platform to other verticals besides developer projects, most importantly for researchers. Researchers still do not have a well-defined task management infrastructure, and hence, we would like to build upon the current codebase and create a new category of research-based projects different from usual developer projects. This creates further needs for the project addition mechanism to be generalised across various categories of projects. Your would also involve:
+
+- Refactoring the codebase for division of categories of the project.
+- Defining and modifying interaction of users with the platform.
+- Distributing user roles and dependent functionalities.
 
 In case of queries or doubts, feel free to ask questions on our Gitter channel or the mailing list!   
 
