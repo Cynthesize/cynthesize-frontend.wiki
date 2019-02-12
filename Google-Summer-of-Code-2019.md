@@ -54,7 +54,7 @@ Also, if you think of any potential idea that could be implemented. Let us know 
 
 ### Improvements in codebase and developer experience 
 
-**Mentors:** @adeora7
+**Mentors:** @adeora7 @scoppiare99
 
 **Difficulty:** Medium
 
@@ -73,7 +73,7 @@ This project is geared towards adding a number of features to the code itself ma
 
 ### Gamification of the project development platform 
 
-**Mentors:** @agbilotia1998
+**Mentors:** @agbilotia1998 @adeora7
 
 **Difficulty:** Medium
 
@@ -87,7 +87,7 @@ The main focus of the project is to add both the user-end functionalities in Ang
 
 ### Feature improvements to the Cynthesize platform 
 
-**Mentors:** @scoppiare99
+**Mentors:** @scoppiare99 @WickedBrat
 
 **Difficulty:** Easy
 
@@ -104,7 +104,7 @@ There are a number of features which would improve the workflow of those buildin
 
 ### Experimental features 
 
-**Mentors:** @WickedBrat
+**Mentors:** @WickedBrat @agbilotia1998
 
 **Difficulty:**: Hard
 
