@@ -1,5 +1,6 @@
 - [Welcome](https://github.com/Cynthesize/frontend/wiki)
 - [The Codebase](https://github.com/Cynthesize/frontend/wiki/Cynthesize-Codebase)
+- [Contributing Guide](https://github.com/Cynthesize/cynthesize-frontend/wiki/Contributing-Guide)
 - Programs
 	- [Google Summer of Code 2019](https://github.com/Cynthesize/frontend/wiki/Google-Summer-of-Code-2019)
 	- [GSoC Proposal template](https://github.com/Cynthesize/frontend/wiki/GSoC-Proposal-Template)
